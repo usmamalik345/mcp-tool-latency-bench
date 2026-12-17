@@ -28,4 +28,4 @@ Run on a shared cloud Linux box (other processes were running), single run, so t
 
 Note: an early version read the server's stdout unbuffered (`bufsize=0`), which makes `readline()` do one syscall per byte. That inflated latency roughly 3x at 32 B, 12x at 1 KB and 40x at 16 KB (first run: p50 0.050 / 0.324 / 4.49 ms). Switching to buffered reads gave the numbers above. Client-side I/O choices can dominate what looks like "tool latency".
 
-Author: [Osama Malik](https://osamamalik.me), AI Agent Engineer. License: MIT.
+Author: [Osama Malik](https://osamamalik.me), AI Agent Engineer in Islamabad, Pakistan. More benchmarks and write-ups: [osamamalik.me/blog](https://osamamalik.me/blog/). License: MIT.
